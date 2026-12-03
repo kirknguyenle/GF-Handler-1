@@ -1,5 +1,5 @@
 {
-  "courseId": "ENGR101-15week-semester-template",
+  "courseId": "GirlFrame_Campaign_1",
   "courseTitle": "Girlframe Campaign 1",
   "exportedAt": "2026-12-03T07:18:57.613Z",
   "iframePresets": [
@@ -18,25 +18,25 @@
   ],
   "sections": [
     {
-      "id": "sec-course-info",
-      "title": "Course Info & Syllabus",
+      "id": "Session_Neg_1_info",
+      "title": "Session -1",
       "color": "#800000",
       "expanded": true,
       "subsections": [
         {
-          "id": "sub-syllabus",
-          "title": "General Information",
+          "id": "sub-doc",
+          "title": "Session -1 Info",
           "expanded": true,
           "pages": [
             {
-              "id": "page-syllabus",
-              "title": "Syllabus & Policies",
+              "id": "page-session-neg-one",
+              "title": "Campaign Premise",
               "published": true,
               "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-syllabus-s1",
+                  "id": "page-session-neg-one-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [
@@ -60,18 +60,18 @@
       ]
     },
     {
-      "id": "sec-week-2",
-      "title": "Week 2",
+      "id": "ses-0",
+      "title": "Session 0",
       "color": "#991b1b",
       "expanded": true,
       "subsections": [
         {
-          "id": "sub-w2-lec",
-          "title": "Lectures",
+          "id": "sub-s0-brf",
+          "title": "Briefings",
           "expanded": true,
           "pages": [
             {
-              "id": "page-w2-mon",
+              "id": "page-s0-mon",
               "title": "Tes",
               "published": true,
               "format": "16:9",
