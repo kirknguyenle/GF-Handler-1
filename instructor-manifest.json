@@ -1,7 +1,7 @@
 {
-  "courseId": "GirlFrame_Campaign_1",
+  "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Girlframe Campaign 1",
-  "exportedAt": "2026-12-03T07:18:57.613Z",
+  "exportedAt": "2026-12-03T07:29:56.019Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -18,25 +18,25 @@
   ],
   "sections": [
     {
-      "id": "Session_Neg_1_info",
-      "title": "Session -1",
+      "id": "sec-course-info",
+      "title": "Course Info & Syllabus",
       "color": "#800000",
       "expanded": true,
       "subsections": [
         {
-          "id": "sub-doc",
-          "title": "Session -1 Info",
+          "id": "sub-syllabus",
+          "title": "General Information",
           "expanded": true,
           "pages": [
             {
-              "id": "page-session-neg-one",
-              "title": "Campaign Premise",
+              "id": "page-syllabus",
+              "title": "Syllabus & Policies",
               "published": true,
               "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
-                  "id": "page-session-neg-one-s1",
+                  "id": "page-syllabus-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [
@@ -60,18 +60,18 @@
       ]
     },
     {
-      "id": "ses-0",
-      "title": "Session 0",
+      "id": "sec-week-2",
+      "title": "Week 2",
       "color": "#991b1b",
       "expanded": true,
       "subsections": [
         {
-          "id": "sub-s0-brf",
-          "title": "Briefings",
+          "id": "sub-w2-lec",
+          "title": "Lectures",
           "expanded": true,
           "pages": [
             {
-              "id": "page-s0-mon",
+              "id": "page-w2-mon",
               "title": "Tes",
               "published": true,
               "format": "16:9",
@@ -595,7 +595,7 @@
       "id": "sec-week-8",
       "title": "Week 8",
       "color": "#991b1b",
-      "expanded": false,
+      "expanded": true,
       "subsections": [
         {
           "id": "sub-w8-lec",
