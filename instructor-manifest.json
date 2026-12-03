@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "ENGR 000 — Made Up Engineering Course",
-  "exportedAt": "2026-12-03T09:02:01.753Z",
+  "exportedAt": "2026-12-03T09:02:47.222Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -33,7 +33,7 @@
               "title": "Session 0",
               "published": true,
               "format": "a4",
-              "updatedAt": 1796091990725,
+              "updatedAt": 1796288551772,
               "slides": [
                 {
                   "id": "page-syllabus-s1",
@@ -171,7 +171,7 @@
               "title": "Mission 1 Tasks",
               "published": true,
               "format": "a4",
-              "updatedAt": 1796288403618,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w1-tasks1-s1",
@@ -202,7 +202,7 @@
               "title": "Main",
               "published": false,
               "format": "16:9",
-              "updatedAt": 1796288389611,
+              "updatedAt": 1796288556514,
               "slides": [
                 {
                   "id": "page-w2-main-s1",
@@ -218,7 +218,7 @@
               "title": "Target",
               "published": false,
               "format": "16:9",
-              "updatedAt": 1796288391871,
+              "updatedAt": 1796288557423,
               "slides": [
                 {
                   "id": "page-w2-target-s1",
@@ -234,7 +234,7 @@
               "title": "Assets",
               "published": false,
               "format": "16:9",
-              "updatedAt": 1796288393391,
+              "updatedAt": 1796288557948,
               "slides": [
                 {
                   "id": "page-w2-assets-s1",
@@ -248,9 +248,9 @@
             {
               "id": "page-w2-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288395382,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w2-update-s1",
@@ -273,7 +273,7 @@
               "title": "Mission 2 Tasks",
               "published": false,
               "format": "a4",
-              "updatedAt": 1796288396904,
+              "updatedAt": 1796288559298,
               "slides": [
                 {
                   "id": "page-w2-tasks1-s1",
@@ -304,7 +304,7 @@
               "title": "Main",
               "published": false,
               "format": "16:9",
-              "updatedAt": 1796288405493,
+              "updatedAt": 1796288561926,
               "slides": [
                 {
                   "id": "page-w3-main-s1",
@@ -320,7 +320,7 @@
               "title": "Target",
               "published": false,
               "format": "16:9",
-              "updatedAt": 1796288406994,
+              "updatedAt": 1796288561454,
               "slides": [
                 {
                   "id": "page-w3-target-s1",
@@ -336,7 +336,7 @@
               "title": "Assets",
               "published": false,
               "format": "16:9",
-              "updatedAt": 1796288411185,
+              "updatedAt": 1796288562344,
               "slides": [
                 {
                   "id": "page-w3-assets-s1",
@@ -352,7 +352,7 @@
               "title": "Update",
               "published": false,
               "format": "16:9",
-              "updatedAt": 1796288408942,
+              "updatedAt": 1796288562839,
               "slides": [
                 {
                   "id": "page-w3-update-s1",
@@ -375,7 +375,7 @@
               "title": "Mission 3 Tasks",
               "published": false,
               "format": "a4",
-              "updatedAt": 1796288415466,
+              "updatedAt": 1796288563495,
               "slides": [
                 {
                   "id": "page-w3-tasks1-s1",
@@ -394,7 +394,7 @@
       "id": "sec-session-4",
       "title": "Session 4",
       "color": "#b91c1c",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w4-brf",
@@ -404,9 +404,9 @@
             {
               "id": "page-w4-main",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288417841,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w4-main-s1",
@@ -420,9 +420,9 @@
             {
               "id": "page-w4-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288420781,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w4-target-s1",
@@ -436,9 +436,9 @@
             {
               "id": "page-w4-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288438130,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w4-assets-s1",
@@ -452,9 +452,9 @@
             {
               "id": "page-w4-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288439876,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w4-update-s1",
@@ -475,9 +475,9 @@
             {
               "id": "page-w4-tasks1",
               "title": "Mission 4 Tasks",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796288441568,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w4-tasks1-s1",
@@ -496,7 +496,7 @@
       "id": "sec-session-5",
       "title": "Session 5",
       "color": "#7f1d1d",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w5-brf",
@@ -506,9 +506,9 @@
             {
               "id": "page-w5-main",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288443996,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w5-main-s1",
@@ -522,9 +522,9 @@
             {
               "id": "page-w5-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288450715,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w5-target-s1",
@@ -538,9 +538,9 @@
             {
               "id": "page-w5-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288452467,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w5-assets-s1",
@@ -554,9 +554,9 @@
             {
               "id": "page-w5-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288453912,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w5-update-s1",
@@ -577,9 +577,9 @@
             {
               "id": "page-w5-tasks1",
               "title": "Mission 5 Tasks",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796288456154,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w5-tasks1-s1",
@@ -598,7 +598,7 @@
       "id": "sec-session-6",
       "title": "Session 6",
       "color": "#a16207",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w6-brf",
@@ -608,9 +608,9 @@
             {
               "id": "page-w6-main",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288461079,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w6-main-s1",
@@ -624,9 +624,9 @@
             {
               "id": "page-w6-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288461463,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w6-target-s1",
@@ -640,9 +640,9 @@
             {
               "id": "page-w6-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288463747,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w6-assets-s1",
@@ -656,9 +656,9 @@
             {
               "id": "page-w6-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288463363,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w6-update-s1",
@@ -679,9 +679,9 @@
             {
               "id": "page-w6-tasks1",
               "title": "Mission 6 Tasks",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796288464860,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w6-tasks1-s1",
@@ -700,7 +700,7 @@
       "id": "sec-session-7",
       "title": "Session 7",
       "color": "#800000",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w7-brf",
@@ -710,9 +710,9 @@
             {
               "id": "page-w7-main",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288468338,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w7-main-s1",
@@ -726,9 +726,9 @@
             {
               "id": "page-w7-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288468720,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w7-target-s1",
@@ -742,9 +742,9 @@
             {
               "id": "page-w7-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288469608,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w7-assets-s1",
@@ -758,9 +758,9 @@
             {
               "id": "page-w7-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288470049,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w7-update-s1",
@@ -781,9 +781,9 @@
             {
               "id": "page-w7-tasks1",
               "title": "Mission 7 Tasks",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796288470773,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w7-tasks1-s1",
@@ -802,7 +802,7 @@
       "id": "sec-session-8",
       "title": "Session 8",
       "color": "#991b1b",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w8-brf",
@@ -812,9 +812,9 @@
             {
               "id": "page-w8-main",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288472704,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w8-main-s1",
@@ -828,9 +828,9 @@
             {
               "id": "page-w8-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288473072,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w8-target-s1",
@@ -844,9 +844,9 @@
             {
               "id": "page-w8-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288475339,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w8-assets-s1",
@@ -860,9 +860,9 @@
             {
               "id": "page-w8-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288475690,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w8-update-s1",
@@ -883,9 +883,9 @@
             {
               "id": "page-w8-tasks1",
               "title": "Mission 8 Tasks",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796288476638,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w8-tasks1-s1",
@@ -904,7 +904,7 @@
       "id": "sec-session-9",
       "title": "Session 9",
       "color": "#660000",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w9-brf",
@@ -914,9 +914,9 @@
             {
               "id": "page-w9-main",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288479477,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w9-main-s1",
@@ -930,9 +930,9 @@
             {
               "id": "page-w9-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288480034,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w9-target-s1",
@@ -946,9 +946,9 @@
             {
               "id": "page-w9-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288480407,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w9-assets-s1",
@@ -962,9 +962,9 @@
             {
               "id": "page-w9-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288481056,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w9-update-s1",
@@ -985,9 +985,9 @@
             {
               "id": "page-w9-tasks1",
               "title": "Mission 9 Tasks",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796288481799,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w9-tasks1-s1",
@@ -1006,7 +1006,7 @@
       "id": "sec-session-10",
       "title": "Session 10",
       "color": "#b91c1c",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w10-brf",
@@ -1016,9 +1016,9 @@
             {
               "id": "page-w10-main",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288484205,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w10-main-s1",
@@ -1032,9 +1032,9 @@
             {
               "id": "page-w10-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288484717,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w10-target-s1",
@@ -1048,9 +1048,9 @@
             {
               "id": "page-w10-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288485280,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w10-assets-s1",
@@ -1064,9 +1064,9 @@
             {
               "id": "page-w10-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288486065,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w10-update-s1",
@@ -1087,9 +1087,9 @@
             {
               "id": "page-w10-tasks1",
               "title": "Mission 10 Tasks",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796288486625,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w10-tasks1-s1",
@@ -1108,7 +1108,7 @@
       "id": "sec-session-11",
       "title": "Session 11",
       "color": "#7f1d1d",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w11-brf",
@@ -1118,9 +1118,9 @@
             {
               "id": "page-w11-main",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288489428,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w11-main-s1",
@@ -1134,9 +1134,9 @@
             {
               "id": "page-w11-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288489865,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w11-target-s1",
@@ -1150,9 +1150,9 @@
             {
               "id": "page-w11-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288492529,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w11-assets-s1",
@@ -1166,9 +1166,9 @@
             {
               "id": "page-w11-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288491730,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w11-update-s1",
@@ -1189,9 +1189,9 @@
             {
               "id": "page-w11-tasks1",
               "title": "Mission 11 Tasks",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796288493588,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w11-tasks1-s1",
@@ -1210,7 +1210,7 @@
       "id": "sec-session-12",
       "title": "Session 12",
       "color": "#a16207",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w12-brf",
@@ -1236,9 +1236,9 @@
             {
               "id": "page-w12-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288496212,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w12-target-s1",
@@ -1252,9 +1252,9 @@
             {
               "id": "page-w12-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288497009,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w12-assets-s1",
@@ -1268,9 +1268,9 @@
             {
               "id": "page-w12-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288498103,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w12-update-s1",
@@ -1291,9 +1291,9 @@
             {
               "id": "page-w12-tasks1",
               "title": "Mission 12 Tasks",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796288498871,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w12-tasks1-s1",
@@ -1312,7 +1312,7 @@
       "id": "sec-session-13",
       "title": "Session 13",
       "color": "#800000",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w13-brf",
@@ -1322,9 +1322,9 @@
             {
               "id": "page-w13-main",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288501328,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w13-main-s1",
@@ -1338,9 +1338,9 @@
             {
               "id": "page-w13-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288501694,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w13-target-s1",
@@ -1354,9 +1354,9 @@
             {
               "id": "page-w13-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288502102,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w13-assets-s1",
@@ -1370,9 +1370,9 @@
             {
               "id": "page-w13-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288502521,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w13-update-s1",
@@ -1393,9 +1393,9 @@
             {
               "id": "page-w13-tasks1",
               "title": "Mission 13 Tasks",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796288503114,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w13-tasks1-s1",
@@ -1414,7 +1414,7 @@
       "id": "sec-session-14",
       "title": "Session 14",
       "color": "#991b1b",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w14-brf",
@@ -1424,9 +1424,9 @@
             {
               "id": "page-w14-main",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288505214,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w14-main-s1",
@@ -1440,9 +1440,9 @@
             {
               "id": "page-w14-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288507050,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w14-target-s1",
@@ -1456,9 +1456,9 @@
             {
               "id": "page-w14-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288506086,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w14-assets-s1",
@@ -1472,9 +1472,9 @@
             {
               "id": "page-w14-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288507511,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w14-update-s1",
@@ -1495,9 +1495,9 @@
             {
               "id": "page-w14-tasks1",
               "title": "Mission 14 Tasks",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796288508760,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w14-tasks1-s1",
@@ -1516,7 +1516,7 @@
       "id": "sec-session-15",
       "title": "Session 15",
       "color": "#660000",
-      "expanded": true,
+      "expanded": false,
       "subsections": [
         {
           "id": "sub-w15-brf",
@@ -1526,9 +1526,9 @@
             {
               "id": "page-w15-main",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288510796,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w15-main-s1",
@@ -1542,9 +1542,9 @@
             {
               "id": "page-w15-target",
               "title": "Target",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288511187,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w15-target-s1",
@@ -1558,9 +1558,9 @@
             {
               "id": "page-w15-assets",
               "title": "Assets",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288511909,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w15-assets-s1",
@@ -1574,9 +1574,9 @@
             {
               "id": "page-w15-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796288512397,
+              "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w15-update-s1",
